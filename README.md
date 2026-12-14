@@ -10,7 +10,8 @@ A 3D car racing game built with three.js, all in one `index.html`. Welcome to Ro
 - 6 tracks with weather (sunset, rain, snow, night), slipstreaming, drifting, nitro and boost pads
 - Hop out of your car in any single-player race (the race goes on without you!) or in Free drive
 - Free drive & tour: walk around and visit 36 tour stops; 12 hidden easter eggs to find
-- Open countryside in Free drive: pay a 300-coin toll to open the gates and drive out past the fence, or use the travel map to pay coins and zoom your car anywhere. 7 places to find out there (town, drift park, lake, windmill farm, beach, burger diner, giant trophy), +250 coins each
+- More realistic look: filmic lighting, natural grass colours, leafy trees and pines in varied greens, steel crash barriers on the outside of corners (you bounce off them)
+- Open countryside in Free drive: pay a 300-coin toll to open the gates and drive out past the fence, or use the travel map to pay coins and zoom your car anywhere. 47 places to find out there, from the town, lake, beach and giant trophy to a castle, airfield, Ferris wheel, gold mine, ski lift, observatory, car museum and treehouse. Each is a 3D landmark with its own road and sign, +250 coins each
 - Daily rewards, daily missions, trophies and a collection book
 
 ## Controls
